@@ -1,7 +1,9 @@
 
 
-export const AllProductPage = () => {
+export default function AllProductPage() {
   return (
     <div>page</div>
   )
 }
+
+
