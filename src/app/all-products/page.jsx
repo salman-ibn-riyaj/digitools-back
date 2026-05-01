@@ -1,6 +1,6 @@
 
 
-export const page = () => {
+export const AllProductPage = () => {
   return (
     <div>page</div>
   )
